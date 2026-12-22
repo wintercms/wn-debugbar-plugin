@@ -24,7 +24,7 @@
     },
     "require": {
         "php": ">=8.2",
-        "composer/installers": "~1.0",
+        "composer/installers": "~1.0 || ^2.4",
         "fruitcake/laravel-debugbar": "^4.2"
     },
     "replace": {
